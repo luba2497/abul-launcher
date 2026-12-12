@@ -1,0 +1,7 @@
+{
+  "minecraft": "1.21.11",
+  "clientVersion": "1.0.0",
+  "clientFile": "abulclient-1.0.0.jar",
+  "fabricApiFile": "fabric-api.jar",
+  "fabricApiFileName": "fabric-api.jar"
+}
